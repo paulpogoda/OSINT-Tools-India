@@ -26,6 +26,7 @@ Feel free to join this project — [OSINT For Countries V2.0](https://github.com
 - [Public Library of India](https://archive.org/details/digitallibraryindia) on Archive.org
 - [Stats of India](https://statsofindia.in)
 - [India Stat](https://www.indiastat.com)
+- [CJP Archive](https://cjparchive.site/data/) - third-party dataset (CSV, JSON, CC BY 4.0, no login) of 299 case files on alleged corruption, electoral bonds, CAG audits and agency action since 2014, each linked to its court order, audit or news source. Covers one national government; built with AI help, not independently reviewed.
 
 ### Courts
 - [E-Courts Services](https://ecourts.gov.in/ecourts_home/)
